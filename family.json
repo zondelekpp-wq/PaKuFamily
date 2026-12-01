@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-22",
+ "updated": "2026-12-01",
  "apps": [
   {
    "id": "paku",
@@ -101,6 +101,23 @@
     "zh": "从里到外搭建一个小伙伴——身体、职业、历史和照顾，全部朗读出来。",
     "uk": "Збудуй друга зсередини – тіло, професії, історія й догляд, усе вголос.",
     "lv": "Uzbūvē draugu no iekšpuses – ķermenis, profesijas, vēsture un rūpes, viss nolasīts balsī."
+   }
+  },
+  {
+   "id": "rakieta",
+   "name": "Rakieta Oluni",
+   "path": "/RakietaOluni/",
+   "cache": "rakietaoluni-",
+   "storage": "rakietaOluni.v1",
+   "desc": {
+    "en": "Learn the times tables with a rocket, stars and lots of laughs.",
+    "pl": "Tabliczka mnożenia z rakietą, gwiazdkami i masą śmiechu.",
+    "de": "Das Einmaleins mit Rakete, Sternen und viel Gelächter.",
+    "es": "Las tablas de multiplicar con un cohete, estrellas y muchas risas.",
+    "fr": "Les tables de multiplication avec une fusée, des étoiles et plein de rires.",
+    "zh": "坐上火箭学乘法表，收集星星，笑声不断。",
+    "uk": "Таблиця множення з ракетою, зірками й купою сміху.",
+    "lv": "Reizrēķins ar raķeti, zvaigznēm un daudz smiekliem."
    }
   }
  ]
