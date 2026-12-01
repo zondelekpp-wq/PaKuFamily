@@ -161,7 +161,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--primary);outline-of
     const tiles = document.getElementById('tiles'), picker = document.getElementById('picker');
     tiles.hidden = editing; picker.hidden = !editing;
     const ch = chosen();
-    tiles.innerHTML = ch.length ? ch.map(a => `<a class="tile" href="${esc(a.path)}" data-id="${esc(a.id)}"><img src="${esc(F.icon(a))}" alt="" width="64" height="64" onerror="this.style.visibility='hidden'"><span>${esc(a.name)}</span></a>`).join('') : `<p class="empty">${esc(tt('none'))}</p>`;
+    tiles.innerHTML = ch.length ? ch.map(a => `<a class="tile" href="${esc(a.path)}" data-id="${esc(a.id)}"><img src="${esc(F.icon(a))}" alt="" width="64" height="64" onerror="this.style.visibility='hidden'"><span>${esc(a.short || a.name)}</span></a>`).join('') : `<p class="empty">${esc(tt('none'))}</p>`;
     picker.innerHTML = apps.map(a => `<label class="pick"><img src="${esc(F.icon(a))}" alt="" width="38" height="38" onerror="this.style.visibility='hidden'"><span>${esc(a.name)}</span><input type="checkbox" data-pick="${esc(a.id)}" ${ch.includes(a) ? 'checked' : ''}></label>`).join('') +
       (ch.length === 1 ? `<label class="auto"><input type="checkbox" id="autoBox" ${auto ? 'checked' : ''}><span>${esc(tt('auto'))}</span></label>` : '');
     document.getElementById('apps').innerHTML = apps.map(a => `
