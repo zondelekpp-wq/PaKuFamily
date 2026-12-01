@@ -119,6 +119,23 @@
     "uk": "Таблиця множення з ракетою, зірками й купою сміху.",
     "lv": "Reizrēķins ar raķeti, zvaigznēm un daudz smiekliem."
    }
+  },
+  {
+   "id": "bravevoice",
+   "name": "PaKuBraveVoice",
+   "path": "/PaKuBraveVoice/",
+   "cache": "pbv-",
+   "storage": "pakuBraveVoice.v1",
+   "desc": {
+    "en": "Say it out loud – practise speaking real phrases, calmly and step by step.",
+    "pl": "Powiedz to na głos – ćwicz mówienie prawdziwymi zwrotami, spokojnie i krok po kroku.",
+    "de": "Sag es laut – übe, echte Sätze auszusprechen, in Ruhe und Schritt für Schritt.",
+    "es": "Dilo en voz alta: practica frases reales con calma y paso a paso.",
+    "fr": "Dis-le à voix haute – entraîne-toi avec de vraies phrases, calmement et pas à pas.",
+    "zh": "大声说出来——用真实的句子练习开口，平静地一步一步来。",
+    "uk": "Скажи це вголос – тренуй мовлення справжніми фразами, спокійно й крок за кроком.",
+    "lv": "Saki to skaļi – trenē runāšanu ar īstām frāzēm, mierīgi un soli pa solim."
+   }
   }
  ]
 }
