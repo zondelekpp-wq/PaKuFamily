@@ -3,7 +3,7 @@
  "apps": [
   {
    "id": "paku",
-   "name": "PaKuReading",
+   "name": "MaZuZoReading",
    "path": "/PaKu/",
    "cache": "drip-reader-pwa-",
    "storage": null,
@@ -20,7 +20,7 @@
   },
   {
    "id": "grounding",
-   "name": "PaKuGrounding",
+   "name": "MaZuZoGrounding",
    "path": "/PaKuGrounding/",
    "cache": "pakugrounding-",
    "storage": "pakugrounding.v1",
@@ -37,7 +37,7 @@
   },
   {
    "id": "steps",
-   "name": "PaKuSteps",
+   "name": "MaZuZoSteps",
    "path": "/PaKuSteps/",
    "cache": "pakusteps-",
    "storage": "pakusteps.v1",
@@ -71,7 +71,7 @@
   },
   {
    "id": "word",
-   "name": "PaKuWord",
+   "name": "MaZuZoWord",
    "path": "/PaKuWord/",
    "cache": "pakuword-",
    "storage": "pakuword.state.v1",
@@ -88,7 +88,7 @@
   },
   {
    "id": "buddy",
-   "name": "PaKuBuddy",
+   "name": "MaZuZoBuddy",
    "path": "/PaKuBuddy/",
    "cache": "pakubuddy-",
    "storage": "buddyBuilder",
@@ -122,7 +122,7 @@
   },
   {
    "id": "bravevoice",
-   "name": "PaKuBraveVoice",
+   "name": "MaZuZoBraveVoice",
    "path": "/PaKuBraveVoice/",
    "cache": "pbv-",
    "storage": "pakuBraveVoice.v1",

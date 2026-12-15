@@ -1,8 +1,8 @@
 {
   "id": "/PaKuFamily/",
-  "name": "PaKu",
-  "short_name": "PaKu",
-  "description": "All free PaKu apps in one place – choose the ones you use.",
+  "name": "MaZuZo",
+  "short_name": "MaZuZo",
+  "description": "All free MaZuZo apps in one place – choose the ones you use.",
   "lang": "en",
   "start_url": "/PaKuFamily/?launcher=1",
   "scope": "/",
