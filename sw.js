@@ -1,8 +1,8 @@
 /* MaZuZo launcher (MaZuZo family hub) – offline cache. Touches only its own cache and its own folder. */
-const VERSION = 'pakufamily-v7';
+const VERSION = 'pakufamily-v8';
 const FILES = ['./', './index.html', './family.js', './family.json', './install.js', './manifest.webmanifest',
   './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './qr.svg',
-  './qr-paku.svg', './qr-grounding.svg', './qr-steps.svg', './qr-honicorn.svg', './qr-word.svg', './qr-buddy.svg', './qr-rakieta.svg', './qr-bravevoice.svg'];
+  './qr-paku.svg', './qr-grounding.svg', './qr-steps.svg', './qr-honicorn.svg', './qr-word.svg', './qr-buddy.svg', './qr-rakieta.svg', './qr-bravevoice.svg', './qr-planner.svg'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => Promise.all(FILES.map(f => c.add(new Request(f, { cache: 'reload' })).catch(() => { })))).then(() => self.skipWaiting()));
 });

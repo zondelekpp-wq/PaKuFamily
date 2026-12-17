@@ -1,142 +1,160 @@
 {
- "updated": "2026-12-01",
- "apps": [
-  {
-   "id": "paku",
-   "name": "MaZuZoReading",
-   "path": "/PaKu/",
-   "cache": "drip-reader-pwa-",
-   "storage": null,
-   "desc": {
-    "en": "Read e-books one chapter at a time.",
-    "pl": "Czytaj e-booki rozdział po rozdziale.",
-    "de": "Lies E-Books Kapitel für Kapitel.",
-    "es": "Lee libros electrónicos capítulo a capítulo.",
-    "fr": "Lis des livres numériques chapitre par chapitre.",
-    "zh": "一章一章地读电子书。",
-    "uk": "Читай електронні книжки розділ за розділом.",
-    "lv": "Lasi e-grāmatas pa vienai nodaļai."
-   }
-  },
-  {
-   "id": "grounding",
-   "name": "MaZuZoGrounding",
-   "path": "/PaKuGrounding/",
-   "cache": "pakugrounding-",
-   "storage": "pakugrounding.v1",
-   "desc": {
-    "en": "Grounding and calm for hard moments.",
-    "pl": "Uziemienie i spokój w trudnych chwilach.",
-    "de": "Erdung und Ruhe für schwere Momente.",
-    "es": "Anclaje y calma para los momentos difíciles.",
-    "fr": "Ancrage et apaisement dans les moments difficiles.",
-    "zh": "在艰难时刻帮助你着陆、平静下来。",
-    "uk": "Заземлення й спокій у важкі хвилини.",
-    "lv": "Iezemēšanās un miers grūtos brīžos."
-   }
-  },
-  {
-   "id": "steps",
-   "name": "MaZuZoSteps",
-   "path": "/PaKuSteps/",
-   "cache": "pakusteps-",
-   "storage": "pakusteps.v1",
-   "desc": {
-    "en": "Tasks broken into small steps, one at a time.",
-    "pl": "Zadania podzielone na małe kroki, jeden naraz.",
-    "de": "Aufgaben in kleinen Schritten, einer nach dem anderen.",
-    "es": "Tareas en pasos pequeños, uno cada vez.",
-    "fr": "Des tâches en petites étapes, une à la fois.",
-    "zh": "把任务拆成小步骤，一次一步。",
-    "uk": "Завдання, поділені на маленькі кроки, по одному.",
-    "lv": "Uzdevumi, sadalīti mazos soļos, pa vienam."
-   }
-  },
-  {
-   "id": "honicorn",
-   "name": "Honicorn",
-   "path": "/Honicorn/",
-   "cache": "honicorn-",
-   "storage": "honicorn",
-   "desc": {
-    "en": "Blow off steam. Safely. Ridiculously.",
-    "pl": "Spuść parę. Bezpiecznie. Absurdalnie.",
-    "de": "Dampf ablassen. Sicher. Absurd.",
-    "es": "Suelta vapor. Seguro. Absurdo.",
-    "fr": "Lâche la vapeur. Sans danger. Sans logique.",
-    "zh": "释放怒气。安全，又荒唐。",
-    "uk": "Випусти пару. Безпечно. Абсурдно.",
-    "lv": "Nolaid tvaiku. Droši. Absurdi."
-   }
-  },
-  {
-   "id": "word",
-   "name": "MaZuZoWord",
-   "path": "/PaKuWord/",
-   "cache": "pakuword-",
-   "storage": "pakuword.state.v1",
-   "desc": {
-    "en": "One word a day, explained properly – also read aloud.",
-    "pl": "Jedno słowo dziennie, porządnie wytłumaczone – także na głos.",
-    "de": "Ein Wort am Tag, richtig erklärt – auch zum Anhören.",
-    "es": "Una palabra al día, bien explicada, también en voz alta.",
-    "fr": "Un mot par jour, bien expliqué – aussi à écouter.",
-    "zh": "每天一个词，讲得明明白白——还能听。",
-    "uk": "Одне слово на день, пояснене як слід – ще й уголос.",
-    "lv": "Viens vārds dienā, kārtīgi izskaidrots – arī balsī."
-   }
-  },
-  {
-   "id": "buddy",
-   "name": "MaZuZoBuddy",
-   "path": "/PaKuBuddy/",
-   "cache": "pakubuddy-",
-   "storage": "buddyBuilder",
-   "desc": {
-    "en": "Build a buddy from the inside out – body, jobs, history and care, read aloud.",
-    "pl": "Zbuduj kumpla od środka – ciało, zawody, historia i opieka, wszystko czytane na głos.",
-    "de": "Bau dir einen Freund von innen nach außen – Körper, Berufe, Geschichte und Pflege, alles vorgelesen.",
-    "es": "Construye un amigo desde dentro: cuerpo, oficios, historia y cuidados, todo leído en voz alta.",
-    "fr": "Construis un copain de l’intérieur – corps, métiers, histoire et soins, tout lu à voix haute.",
-    "zh": "从里到外搭建一个小伙伴——身体、职业、历史和照顾，全部朗读出来。",
-    "uk": "Збудуй друга зсередини – тіло, професії, історія й догляд, усе вголос.",
-    "lv": "Uzbūvē draugu no iekšpuses – ķermenis, profesijas, vēsture un rūpes, viss nolasīts balsī."
-   }
-  },
-  {
-   "id": "rakieta",
-   "name": "Rakieta Oluni",
-   "path": "/RakietaOluni/",
-   "cache": "rakietaoluni-",
-   "storage": "rakietaOluni.v1",
-   "desc": {
-    "en": "Learn the times tables with a rocket, stars and lots of laughs.",
-    "pl": "Tabliczka mnożenia z rakietą, gwiazdkami i masą śmiechu.",
-    "de": "Das Einmaleins mit Rakete, Sternen und viel Gelächter.",
-    "es": "Las tablas de multiplicar con un cohete, estrellas y muchas risas.",
-    "fr": "Les tables de multiplication avec une fusée, des étoiles et plein de rires.",
-    "zh": "坐上火箭学乘法表，收集星星，笑声不断。",
-    "uk": "Таблиця множення з ракетою, зірками й купою сміху.",
-    "lv": "Reizrēķins ar raķeti, zvaigznēm un daudz smiekliem."
-   }
-  },
-  {
-   "id": "bravevoice",
-   "name": "MaZuZoBraveVoice",
-   "path": "/PaKuBraveVoice/",
-   "cache": "pbv-",
-   "storage": "pakuBraveVoice.v1",
-   "desc": {
-    "en": "Say it out loud – practise speaking real phrases, calmly and step by step.",
-    "pl": "Powiedz to na głos – ćwicz mówienie prawdziwymi zwrotami, spokojnie i krok po kroku.",
-    "de": "Sag es laut – übe, echte Sätze auszusprechen, in Ruhe und Schritt für Schritt.",
-    "es": "Dilo en voz alta: practica frases reales con calma y paso a paso.",
-    "fr": "Dis-le à voix haute – entraîne-toi avec de vraies phrases, calmement et pas à pas.",
-    "zh": "大声说出来——用真实的句子练习开口，平静地一步一步来。",
-    "uk": "Скажи це вголос – тренуй мовлення справжніми фразами, спокійно й крок за кроком.",
-    "lv": "Saki to skaļi – trenē runāšanu ar īstām frāzēm, mierīgi un soli pa solim."
-   },
-   "short": "BraveVoice"
-  }
- ]
+  "updated": "2026-12-17",
+  "apps": [
+    {
+      "id": "paku",
+      "name": "MaZuZoReading",
+      "path": "/PaKu/",
+      "cache": "drip-reader-pwa-",
+      "storage": null,
+      "desc": {
+        "en": "Read e-books one chapter at a time.",
+        "pl": "Czytaj e-booki rozdział po rozdziale.",
+        "de": "Lies E-Books Kapitel für Kapitel.",
+        "es": "Lee libros electrónicos capítulo a capítulo.",
+        "fr": "Lis des livres numériques chapitre par chapitre.",
+        "zh": "一章一章地读电子书。",
+        "uk": "Читай електронні книжки розділ за розділом.",
+        "lv": "Lasi e-grāmatas pa vienai nodaļai."
+      }
+    },
+    {
+      "id": "grounding",
+      "name": "MaZuZoGrounding",
+      "path": "/PaKuGrounding/",
+      "cache": "pakugrounding-",
+      "storage": "pakugrounding.v1",
+      "desc": {
+        "en": "Grounding and calm for hard moments.",
+        "pl": "Uziemienie i spokój w trudnych chwilach.",
+        "de": "Erdung und Ruhe für schwere Momente.",
+        "es": "Anclaje y calma para los momentos difíciles.",
+        "fr": "Ancrage et apaisement dans les moments difficiles.",
+        "zh": "在艰难时刻帮助你着陆、平静下来。",
+        "uk": "Заземлення й спокій у важкі хвилини.",
+        "lv": "Iezemēšanās un miers grūtos brīžos."
+      }
+    },
+    {
+      "id": "steps",
+      "name": "MaZuZoSteps",
+      "path": "/PaKuSteps/",
+      "cache": "pakusteps-",
+      "storage": "pakusteps.v1",
+      "desc": {
+        "en": "Tasks broken into small steps, one at a time.",
+        "pl": "Zadania podzielone na małe kroki, jeden naraz.",
+        "de": "Aufgaben in kleinen Schritten, einer nach dem anderen.",
+        "es": "Tareas en pasos pequeños, uno cada vez.",
+        "fr": "Des tâches en petites étapes, une à la fois.",
+        "zh": "把任务拆成小步骤，一次一步。",
+        "uk": "Завдання, поділені на маленькі кроки, по одному.",
+        "lv": "Uzdevumi, sadalīti mazos soļos, pa vienam."
+      }
+    },
+    {
+      "id": "planner",
+      "name": "MaZuZoPlanner",
+      "short": "Planner",
+      "path": "/PaKuPlanner/",
+      "cache": "pakuplanner-",
+      "storage": "pakuplanner.v1",
+      "desc": {
+        "en": "Plan the gentle way: fill about 60% and count it as a win. Start any month.",
+        "pl": "Planer na spokojnie: wypełnij ok. 60% i to już wygrana. Zacznij od dowolnego miesiąca.",
+        "de": "Planen ohne Druck: etwa 60 % ausfüllen zählt als Erfolg. Starte in jedem Monat.",
+        "es": "Planifica sin presión: rellena un 60 % y ya es una victoria. Empieza cualquier mes.",
+        "fr": "Planifier sans pression : remplir environ 60 %, c’est déjà gagné. Commencez n’importe quel mois.",
+        "zh": "轻松做计划：填满约 60% 就算成功。任何月份都能开始。",
+        "uk": "Планування без тиску: заповніть близько 60 % – і це вже перемога. Почніть з будь-якого місяця.",
+        "lv": "Plānošana bez spiediena: aizpildi ap 60 % – un tā jau ir uzvara. Sāc jebkurā mēnesī."
+      }
+    },
+    {
+      "id": "honicorn",
+      "name": "Honicorn",
+      "path": "/Honicorn/",
+      "cache": "honicorn-",
+      "storage": "honicorn",
+      "desc": {
+        "en": "Blow off steam. Safely. Ridiculously.",
+        "pl": "Spuść parę. Bezpiecznie. Absurdalnie.",
+        "de": "Dampf ablassen. Sicher. Absurd.",
+        "es": "Suelta vapor. Seguro. Absurdo.",
+        "fr": "Lâche la vapeur. Sans danger. Sans logique.",
+        "zh": "释放怒气。安全，又荒唐。",
+        "uk": "Випусти пару. Безпечно. Абсурдно.",
+        "lv": "Nolaid tvaiku. Droši. Absurdi."
+      }
+    },
+    {
+      "id": "word",
+      "name": "MaZuZoWord",
+      "path": "/PaKuWord/",
+      "cache": "pakuword-",
+      "storage": "pakuword.state.v1",
+      "desc": {
+        "en": "One word a day, explained properly – also read aloud.",
+        "pl": "Jedno słowo dziennie, porządnie wytłumaczone – także na głos.",
+        "de": "Ein Wort am Tag, richtig erklärt – auch zum Anhören.",
+        "es": "Una palabra al día, bien explicada, también en voz alta.",
+        "fr": "Un mot par jour, bien expliqué – aussi à écouter.",
+        "zh": "每天一个词，讲得明明白白——还能听。",
+        "uk": "Одне слово на день, пояснене як слід – ще й уголос.",
+        "lv": "Viens vārds dienā, kārtīgi izskaidrots – arī balsī."
+      }
+    },
+    {
+      "id": "buddy",
+      "name": "MaZuZoBuddy",
+      "path": "/PaKuBuddy/",
+      "cache": "pakubuddy-",
+      "storage": "buddyBuilder",
+      "desc": {
+        "en": "Build a buddy from the inside out – body, jobs, history and care, read aloud.",
+        "pl": "Zbuduj kumpla od środka – ciało, zawody, historia i opieka, wszystko czytane na głos.",
+        "de": "Bau dir einen Freund von innen nach außen – Körper, Berufe, Geschichte und Pflege, alles vorgelesen.",
+        "es": "Construye un amigo desde dentro: cuerpo, oficios, historia y cuidados, todo leído en voz alta.",
+        "fr": "Construis un copain de l’intérieur – corps, métiers, histoire et soins, tout lu à voix haute.",
+        "zh": "从里到外搭建一个小伙伴——身体、职业、历史和照顾，全部朗读出来。",
+        "uk": "Збудуй друга зсередини – тіло, професії, історія й догляд, усе вголос.",
+        "lv": "Uzbūvē draugu no iekšpuses – ķermenis, profesijas, vēsture un rūpes, viss nolasīts balsī."
+      }
+    },
+    {
+      "id": "rakieta",
+      "name": "Rakieta Oluni",
+      "path": "/RakietaOluni/",
+      "cache": "rakietaoluni-",
+      "storage": "rakietaOluni.v1",
+      "desc": {
+        "en": "Learn the times tables with a rocket, stars and lots of laughs.",
+        "pl": "Tabliczka mnożenia z rakietą, gwiazdkami i masą śmiechu.",
+        "de": "Das Einmaleins mit Rakete, Sternen und viel Gelächter.",
+        "es": "Las tablas de multiplicar con un cohete, estrellas y muchas risas.",
+        "fr": "Les tables de multiplication avec une fusée, des étoiles et plein de rires.",
+        "zh": "坐上火箭学乘法表，收集星星，笑声不断。",
+        "uk": "Таблиця множення з ракетою, зірками й купою сміху.",
+        "lv": "Reizrēķins ar raķeti, zvaigznēm un daudz smiekliem."
+      }
+    },
+    {
+      "id": "bravevoice",
+      "name": "MaZuZoBraveVoice",
+      "path": "/PaKuBraveVoice/",
+      "cache": "pbv-",
+      "storage": "pakuBraveVoice.v1",
+      "desc": {
+        "en": "Say it out loud – practise speaking real phrases, calmly and step by step.",
+        "pl": "Powiedz to na głos – ćwicz mówienie prawdziwymi zwrotami, spokojnie i krok po kroku.",
+        "de": "Sag es laut – übe, echte Sätze auszusprechen, in Ruhe und Schritt für Schritt.",
+        "es": "Dilo en voz alta: practica frases reales con calma y paso a paso.",
+        "fr": "Dis-le à voix haute – entraîne-toi avec de vraies phrases, calmement et pas à pas.",
+        "zh": "大声说出来——用真实的句子练习开口，平静地一步一步来。",
+        "uk": "Скажи це вголос – тренуй мовлення справжніми фразами, спокійно й крок за кроком.",
+        "lv": "Saki to skaļi – trenē runāšanu ar īstām frāzēm, mierīgi un soli pa solim."
+      },
+      "short": "BraveVoice"
+    }
+  ]
 }
